@@ -1,0 +1,179 @@
+{
+  "default": {
+    "maturity_days_min": 345,
+    "maturity_days_max": 360,
+    "maturity_months_min": 11.5,
+    "maturity_months_max": 12.0,
+    "description": "Default maturity window for unknown varieties"
+  },
+  "varieties": {
+    "Co 18001": {
+      "mean_ccs": 15.69,
+      "min_ccs": 11.17,
+      "max_ccs": 18.55,
+      "std_ccs": 2.0,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 15.69 t/ha across 11 locations"
+    },
+    "Co 18002": {
+      "mean_ccs": 15.57,
+      "min_ccs": 11.42,
+      "max_ccs": 19.47,
+      "std_ccs": 2.25,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 15.57 t/ha across 11 locations"
+    },
+    "Co 18003": {
+      "mean_ccs": 16.45,
+      "min_ccs": 12.51,
+      "max_ccs": 20.73,
+      "std_ccs": 1.83,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 16.45 t/ha across 11 locations"
+    },
+    "Co 18009": {
+      "mean_ccs": 16.74,
+      "min_ccs": 14.2,
+      "max_ccs": 18.6,
+      "std_ccs": 1.35,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 16.74 t/ha across 11 locations"
+    },
+    "Co 18012": {
+      "mean_ccs": 15.27,
+      "min_ccs": 11.43,
+      "max_ccs": 18.7,
+      "std_ccs": 1.86,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 15.27 t/ha across 11 locations"
+    },
+    "Co 18013": {
+      "mean_ccs": 16.26,
+      "min_ccs": 13.57,
+      "max_ccs": 20.54,
+      "std_ccs": 1.9,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 16.26 t/ha across 11 locations"
+    },
+    "Co 18024": {
+      "mean_ccs": 16.37,
+      "min_ccs": 14.3,
+      "max_ccs": 18.51,
+      "std_ccs": 1.29,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 16.37 t/ha across 11 locations"
+    },
+    "CoVC 18061": {
+      "mean_ccs": 14.82,
+      "min_ccs": 11.48,
+      "max_ccs": 16.75,
+      "std_ccs": 1.74,
+      "locations_count": 11,
+      "maturity_days_min": 330,
+      "maturity_days_max": 360,
+      "maturity_months_min": 11.0,
+      "maturity_months_max": 12.0,
+      "description": "Average CCS: 14.82 t/ha across 11 locations"
+    },
+    "CoN 18071": {
+      "mean_ccs": 14.93,
+      "min_ccs": 10.86,
+      "max_ccs": 17.79,
+      "std_ccs": 1.85,
+      "locations_count": 11,
+      "maturity_days_min": 330,
+      "maturity_days_max": 360,
+      "maturity_months_min": 11.0,
+      "maturity_months_max": 12.0,
+      "description": "Average CCS: 14.93 t/ha across 11 locations"
+    },
+    "CoN 18072": {
+      "mean_ccs": 15.43,
+      "min_ccs": 11.64,
+      "max_ccs": 18.33,
+      "std_ccs": 1.6,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 15.43 t/ha across 11 locations"
+    },
+    "CoVSI 18121": {
+      "mean_ccs": 16.47,
+      "min_ccs": 13.16,
+      "max_ccs": 19.34,
+      "std_ccs": 1.7,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 16.47 t/ha across 11 locations"
+    },
+    "Co 86032": {
+      "mean_ccs": 15.97,
+      "min_ccs": 11.71,
+      "max_ccs": 19.65,
+      "std_ccs": 2.1,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 15.97 t/ha across 11 locations"
+    },
+    "CoC 671": {
+      "mean_ccs": 17.17,
+      "min_ccs": 12.79,
+      "max_ccs": 20.75,
+      "std_ccs": 2.04,
+      "locations_count": 11,
+      "maturity_days_min": 345,
+      "maturity_days_max": 375,
+      "maturity_months_min": 11.5,
+      "maturity_months_max": 12.5,
+      "description": "Average CCS: 17.17 t/ha across 11 locations"
+    },
+    "Co 09004": {
+      "mean_ccs": 18.08,
+      "min_ccs": 14.2,
+      "max_ccs": 21.01,
+      "std_ccs": 2.05,
+      "locations_count": 11,
+      "maturity_days_min": 360,
+      "maturity_days_max": 390,
+      "maturity_months_min": 12.0,
+      "maturity_months_max": 13.0,
+      "description": "Average CCS: 18.08 t/ha across 11 locations"
+    }
+  }
+}
